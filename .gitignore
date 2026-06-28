@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets / local config
+.env
+.env.*
+.claude/
+
+# Databases (large, regenerable from CSVs via build_db.py)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+tennis.db*
+
+# External data (Sackmann tennis_wta fork) + its own git repo
+data/
+
+# Next.js dashboard (separate git repo) + build artifacts
+web/
+
+# Model training artifacts (regenerable)
+catboost_info/
+notebooks/catboost_info/
+
+# Generated social content
+social/output/
+
+# Large / scratch binaries
+*.pdf
+image*.png
+pngwing*.png
+logo_final*.png
+Untitled
+
+# OS
+.DS_Store
+
+# Stray symlink to a personal file outside the project
+career_plan.md
